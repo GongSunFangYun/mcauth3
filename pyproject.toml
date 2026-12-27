@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mcauth3"
-version = "1.1.0"
+version = "2.0.0"
 authors = [
     {name = "GongSunFangYun", email = "721506497@qq.com"},
 ]
@@ -13,7 +13,8 @@ readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
 dependencies = [
-    "requests~=2.32.5",
+    "httpx~=0.29.0",
+    "typing_extensions>=4.12",
 ]
 
 [project.urls]
