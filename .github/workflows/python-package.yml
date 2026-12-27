@@ -2,7 +2,7 @@ name: Python Package
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   release:
     types: [published]
   workflow_dispatch:
